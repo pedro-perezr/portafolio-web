@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi portafolio web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-portfolio sticky-top">
+        <div class="container">
+            <span class="navbar-brand">Mi portafolio Web</span>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre-mi"><strong>Sobre mí</strong></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#proyectos"><strong>Proyectos</strong></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto"><strong>Contacto</strong></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<main class="container my-5">
+    <section id="sobre-mi" class="py-5 mb-5">
+        <div class="row align-items-center sobre-mi-card">
+           <div class="col-md-7 order-md-1 text-start">
+               <h1 class="titulo-grande mb-3">
+                  <span class="texto-acento">Pedro Pérez</span>
+              </h1>
+
+              <p class="lead">
+                 Estudiante de JavaScript Full Stack, con muchas ganas de seguir aprendiendo,
+                 mejorar mis habilidades y participar en proyectos que demuestren mi crecimiento
+                 como desarrollador.
+             </p>
+
+                <h3 class="mt-4 mb-2">Habilidades</h3>
+                <p>
+                   <span class="badge bg-primary me-2 mb-2">HTML</span>
+                   <span class="badge bg-success me-2 mb-2">CSS</span>
+                   <span class="badge bg-warning text-dark me-2 mb-2">JavaScript</span>
+                </p>
+
+                <a class="btn btn-outline-primary"
+                 href="https://www.linkedin.com/in/pedro-p%C3%A9rez-2a0280174/"
+                 target="_blank">
+                 LinkedIn
+             </a>
+         </div>
+     </div>
+    </section>
+
+    <section id="proyectos" class="row mb-5">
+        <div class="col-md-10">
+            <h2 class="mb-3">Mis Proyectos</h2>
+            <ul class="list-group">
+                <li class="list-group-item">
+                <strong>Página "Hola Mundo"</strong>
+                <p class="mb-0">Mi primera página web utilizando HTML5.</p>
+                </li>
+                <li class="list-group-item">
+                <strong>Portafolio Web</strong>
+                <p class="mb-0">Página en desarrollo en donde presentare mis futuros proyectos como desarrollador.</p>    
+                </li>               
+            </ul>
+        </div>    
+    </section>
+
+    <section id="contacto" class="row my-5">
+        <div class="col-md-6 mx-auto">
+            <h2 class="text-center mb-4">Contacto</h2>
+
+            <div id="form-msg" class="mb-3"></div>
+
+            <form id="contact-form" action="#" method="post" class="p-4 bg-dark text-white rounded" novalidate>
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" class="form-control" required>          
+                </div>
+
+                <div class="mb-3">
+                    <label for="correo" class="form-label">Correo:</label>
+                    <input type="email" id="correo" name="correo" class="form-control" required>               
+                </div>
+
+                <div class="mb-3">
+                    <label for="mensaje" class="form-label">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" class="form-control" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary w-100">
+                    Enviar
+                </button>
+            </form>
+        </div>        
+    </section>
+</main>
+
+<footer class="bg-dark text-white text-center py-3 mt-5">
+    <p>2025. Portafolio web creado por Pedro Pérez. Todos los derechos reservados.</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="assets/js/script.js"></script>
+<script>
+    console.log("jQuery cargado desde CDN");
+</script>
+</body>
+</html>
